@@ -1,0 +1,15 @@
+# Private documents (CV, career records, source material) — never publish
+context/
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
