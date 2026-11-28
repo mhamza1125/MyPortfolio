@@ -94,10 +94,10 @@
 
     .hero-ctas .btn { flex: 1 1 100%; }
 
-    .float-chip { padding: 0.45rem 0.7rem; gap: 0.5rem; }
-    .float-chip i { width: 28px; height: 28px; font-size: 0.8rem; }
-    .float-chip strong { font-size: 0.78rem; }
-    .float-chip span { font-size: 0.66rem; }
+    .float-chip { padding: 0.35rem 0.6rem 0.35rem 0.4rem; gap: 0.4rem; border-radius: 10px; }
+    .float-chip i { width: 24px; height: 24px; font-size: 0.7rem; border-radius: 7px; }
+    .float-chip strong { font-size: 0.7rem; }
+    .float-chip span { font-size: 0.6rem; }
     .chip-top { left: -16%; top: 4%; }
     .chip-bottom { right: -16%; bottom: 4%; }
 
